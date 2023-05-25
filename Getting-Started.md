@@ -13,3 +13,9 @@ Using the [Connect](https://github.com/mewgem/mewgemlink/wiki/Connect) Function 
 ```js
 await myapp.connect()
 ```
+### Step 3 Creating a Call
+Using the [Create Call](https://github.com/mewgem/mewgemlink/wiki/Creating-Calls) Function we make a call for a user to approve 
+```js
+myapp.createcall([myapp.permTypes.VIEW_PROFILE]).
+```
+Here we pass in an a array of [permTypes](https://github.com/mewgem/mewgemlink/wiki/permTypes) to specify what permissions we want from the user.
