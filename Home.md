@@ -1,1 +1,11 @@
-Welcome to the mewgemlink wiki!
+# Welcome
+Welcome to the wiki
+# Getting started
+## Making an app
+First you will need a MewGem app. _Currently not available
+## Setting up code
+### Step 1 import
+```js
+const mgapp = require('mewgemlink');
+const myapp = new mgapp('<APPID>','<APPTOKEN>');
+```
