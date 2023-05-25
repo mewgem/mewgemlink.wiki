@@ -19,3 +19,10 @@ Using the [Create Call](https://github.com/mewgem/mewgemlink/wiki/Creating-Calls
 myapp.createcall([myapp.permTypes.VIEW_PROFILE]).
 ```
 Here we pass in an a array of [permTypes](https://github.com/mewgem/mewgemlink/wiki/permTypes) to specify what permissions we want from the user.
+### Step 4 waiting for an approved call
+Using the [on event](https://github.com/mewgem/mewgemlink/wiki/on-events) callback we can wait for when a user approves a call.
+```js
+ myapp.on('approvecall', async (msg) => {
+console.log("Call Approved")
+})
+```
