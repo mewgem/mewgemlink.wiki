@@ -2,7 +2,7 @@
 Welcome to the wiki
 # Getting started
 ## Making an app
-First you will need a MewGem app. _Currently not available
+First you will need a MewGem app. _Currently not available_
 ## Setting up code
 ### Step 1 import
 ```js
