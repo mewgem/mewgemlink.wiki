@@ -7,3 +7,7 @@ First you will need a MewGem app. _Currently not available_
 const mgapp = require('mewgemlink');
 const myapp = new mgapp('<APPID>','<APPTOKEN>');
 ```
+### Step 2 connecting the app
+```js
+myapp.connect()
+```
