@@ -1,0 +1,1 @@
+[Get Started](https://github.com/mewgem/mewgemlink/wiki/Getting-Started)
