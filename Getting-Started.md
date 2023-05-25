@@ -1,5 +1,3 @@
-# Welcome
-Welcome to the wiki
 # Getting started
 ## Making an app
 First you will need a MewGem app. _Currently not available_
