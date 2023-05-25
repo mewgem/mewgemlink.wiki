@@ -1,8 +1,6 @@
 # Using Calls
 ```js
-myapp.createcall([myapp.permTypes.VIEW_PROFILE,myapp.permTypes.VIEW_FOLLOWING]).then((res) => {
-    console.log(res);
-}).catch((err) => {
-    console.log(err);
-})
+    await myapp.usecall(callid,action)
 ```
+callid - id of the call you want to use
+action - what should be executed on the call. See [Actions](https://github.com/mewgem/mewgemlink/wiki/Actions)
