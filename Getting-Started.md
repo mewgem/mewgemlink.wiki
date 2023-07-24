@@ -25,6 +25,7 @@ Using the [on event](https://github.com/mewgem/mewgemlink/wiki/on-events) callba
 myapp.on('approvecall', async (msg) => {
 console.log("Call Approved")
 })
+```
 ### Step 5 Using the approved call
 Using the code from above and adding a [Use Call](https://github.com/mewgem/mewgemlink/wiki/UseCalls) function. We can use a call once it is approved.
 ```js
